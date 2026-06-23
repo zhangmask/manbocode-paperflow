@@ -1,0 +1,16 @@
+node_modules/
+.dev-home*
+.dev-home/
+.bun/
+dist/
+_build_check/
+_c*
+*.wasm
+.next/
+.turbo/
+target/
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.local
